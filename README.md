@@ -25,6 +25,7 @@ Rather than relying on a single paradigm, this repository bridges **Frequentist 
 *Observed log-prices vs. the smoothed latent state $m_t$ extracted by the Kalman Filter over the most recent 400 trading days.*
 
 
+
 ##  Why This Stack? (Methodological & Technical Rationale)
 
 ### 1. Why Student-*t* over Normal Innovations in GARCH(1,1)?
