@@ -15,9 +15,9 @@ Rather than relying on a single paradigm, this repository bridges **Frequentist 
 
 ##  Why This Stack? (Methodological & Technical Rationale)
 
-### 1. Why Student-$t$ over Normal Innovations in GARCH(1,1)?
+### 1. Why Student-*t* over Normal Innovations in GARCH(1,1)?
 Financial returns exhibit **volatility clustering** (calm periods followed by turbulent periods) and **leptokurtosis** (fat tails—extreme crashes happen far more often than a Gaussian distribution predicts). 
-* By fitting both models and running a **Likelihood Ratio (LR) Test**, this pipeline empirically demonstrates why a heavy-tailed **Student-$t$** distribution captures market tail risk significantly better than a standard Normal assumption.
+* By fitting both models and running a **Likelihood Ratio (LR) Test**, this pipeline empirically demonstrates why a heavy-tailed **Student-*t*** distribution captures market tail risk significantly better than a standard Normal assumption.
 * It also computes **volatility persistence** ($\alpha_1 + \beta_1$) and the **shock half-life**—telling us exactly how many trading days it takes for a market shock's impact on volatility to decay by 50%.
 
 ### 2. What Makes Bayesian MCMC So Valuable Here?
