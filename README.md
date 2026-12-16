@@ -1,7 +1,5 @@
 #  Financial Volatility & Latent Trend Modeling: GARCH(1,1), Bayesian MCMC & Kalman Filter
 
-# 📈 Financial Volatility & Latent Trend Modeling: GARCH(1,1), Bayesian MCMC & Kalman Filter
-
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)]([AGREGAR_HTTPS]www.python.org/downloads/)
 [![Numba Accelerated](https://img.shields.io/badge/Numba-Accelerated-00A3E0.svg)]([AGREGAR_HTTPS]numba.pydata.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]([AGREGAR_HTTPS]opensource.org/licenses/MIT)
