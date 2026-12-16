@@ -13,6 +13,18 @@ Rather than relying on a single paradigm, this repository bridges **Frequentist 
 
 ---
 
+
+## Key Results & Visualizations
+
+### Conditional Volatility & Bayesian Persistence Posterior
+![GARCH Volatility and Posteriors](garch_volatility_and_posteriors.png)
+*Left: Daily conditional volatility (%) estimated via Student-t GARCH(1,1). Right: Bayesian posterior histogram of volatility persistence ($\alpha_1 + \beta_1$).*
+
+### Latent Price Trend Extraction (Kalman Filter)
+![Kalman Price Level](kalman_price_level.png)
+*Observed log-prices vs. the smoothed latent state $m_t$ extracted by the Kalman Filter over the most recent 400 trading days.*
+
+
 ##  Why This Stack? (Methodological & Technical Rationale)
 
 ### 1. Why Student-*t* over Normal Innovations in GARCH(1,1)?
