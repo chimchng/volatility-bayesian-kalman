@@ -19,6 +19,15 @@ python volatility_and_state_space.py
 - `garch_volatility_and_posteriors.png` — Estimated Student-$t$ conditional volatility and MCMC posterior density of persistence ($\alpha_1 + \beta_1$).
 - `kalman_price_level.png` — Observed log-prices vs. Kalman-filtered latent trend.
 
+- ## Why These Algorithms Matter in Practice
+
+Standard constant-variance models fail to capture key stylized facts of financial time series. Each component in this pipeline addresses a specific limitation:
+
+- **Student-$t$ GARCH(1,1) vs. Gaussian Models:** Financial returns exhibit volatility clustering and heavy tails (extreme crashes and rallies occur far more often than a Normal distribution predicts). Switching to Student-$t$ innovations captures tail risk accurately, while persistence ($\alpha_1 + \beta_1$) and shock half-life quantify how long turbulence lingers in the market.
+- **Bayesian MCMC with Numba (`@njit`):** Maximum Likelihood returns single point estimates without revealing parameter uncertainty. Sampling the full posterior via Metropolis-Hastings provides credible intervals for risk parameters and incorporates prior regularization—while Numba JIT compilation makes thousands of sequential likelihood evaluations run in milliseconds instead of minutes.
+- **Local-Level Kalman Filter:** Observed market prices blend fundamental trend movements ($W$) with transient microstructure noise ($V$). The Kalman filter recursively updates the latent price level in real time and adapts its gain ($K_t$) automatically based on the signal-to-noise ratio.
+
+
 ## Data Source
 
 Historical daily index prices are retrieved via the open-source `yfinance` library from Yahoo Finance.
